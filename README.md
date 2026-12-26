@@ -45,6 +45,9 @@ python -m osvideo.sample --ckpt out/ckpt.pt --label circle --n 4 --out out/circl
 
 Training uses a GPU automatically if one is present. Add `--resume` to continue a run.
 
+To train on a free GPU, open
+[`notebooks/train_moving_shapes.ipynb`](notebooks/train_moving_shapes.ipynb) in Colab or Kaggle.
+
 ## Model sizes
 
 | Preset | Parameters | Clip | Where to train |
