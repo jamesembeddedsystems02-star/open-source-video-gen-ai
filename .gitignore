@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# checkpoints and generated samples
+out/
+*.pt
+*.npz
