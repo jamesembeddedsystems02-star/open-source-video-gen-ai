@@ -1,4 +1,4 @@
-# open-source-video
+# open-source-video-gen-ai
 
 A small video generation model built and trained from scratch, fully open source (MIT).
 No pretrained weights and no code copied from other projects.
